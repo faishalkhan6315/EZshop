@@ -1,0 +1,99 @@
+{
+  "categories": [
+    "Electronics",
+    "Fashion",
+    "Home",
+    "Books"
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "price": 2999,
+      "description": "High\u2011quality wireless headphones with noise cancellation.",
+      "image": "https://picsum.photos/seed/wh/600/400",
+      "rating": 4.5,
+      "ratingCount": 134,
+      "category": "Electronics",
+      "stock": 25
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "price": 4999,
+      "description": "Fitness tracking with heart rate monitor and notifications.",
+      "image": "https://picsum.photos/seed/sw/600/400",
+      "rating": 4.1,
+      "ratingCount": 210,
+      "category": "Electronics",
+      "stock": 30
+    },
+    {
+      "id": 3,
+      "name": "Cotton T\u2011Shirt",
+      "price": 599,
+      "description": "Soft, breathable cotton tee for everyday comfort.",
+      "image": "https://picsum.photos/seed/tee/600/400",
+      "rating": 4.0,
+      "ratingCount": 88,
+      "category": "Fashion",
+      "stock": 100
+    },
+    {
+      "id": 4,
+      "name": "Ceramic Mug",
+      "price": 299,
+      "description": "Minimal mug for coffee/tea lovers.",
+      "image": "https://picsum.photos/seed/mug/600/400",
+      "rating": 4.3,
+      "ratingCount": 54,
+      "category": "Home",
+      "stock": 60
+    },
+    {
+      "id": 5,
+      "name": "LED Desk Lamp",
+      "price": 1299,
+      "description": "Adjustable brightness with eye\u2011care lighting.",
+      "image": "https://picsum.photos/seed/lamp/600/400",
+      "rating": 4.6,
+      "ratingCount": 321,
+      "category": "Home",
+      "stock": 18
+    },
+    {
+      "id": 6,
+      "name": "Backpack",
+      "price": 1499,
+      "description": "Durable backpack with multiple compartments.",
+      "image": "https://picsum.photos/seed/bag/600/400",
+      "rating": 4.2,
+      "ratingCount": 145,
+      "category": "Fashion",
+      "stock": 40
+    },
+    {
+      "id": 7,
+      "name": "Novel: The Explorer",
+      "price": 399,
+      "description": "A gripping adventure novel.",
+      "image": "https://picsum.photos/seed/book/600/400",
+      "rating": 4.4,
+      "ratingCount": 67,
+      "category": "Books",
+      "stock": 70
+    },
+    {
+      "id": 8,
+      "name": "Bluetooth Speaker",
+      "price": 1999,
+      "description": "Portable speaker with deep bass.",
+      "image": "https://picsum.photos/seed/speaker/600/400",
+      "rating": 4.3,
+      "ratingCount": 204,
+      "category": "Electronics",
+      "stock": 35
+    }
+  ],
+  "orders": []
+}
